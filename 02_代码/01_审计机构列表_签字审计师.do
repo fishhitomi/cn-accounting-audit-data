@@ -8,7 +8,9 @@
 clear all
 set more off
 
-global root "请替换为本地地址"
+* 自动定位项目根目录 (本 do 文件所在目录的上一级)
+global root = subinstr(subinstr("`c(filename)'", "\", "/", .), "/02_code/01_*.do", "", .)
+if "$root" == "" global root "."
 global raw  "$root\00_原始数据"
 global mid  "$root\01_中间数据"
 

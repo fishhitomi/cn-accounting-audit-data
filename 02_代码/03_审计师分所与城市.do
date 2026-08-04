@@ -1,5 +1,5 @@
 *======================================================================
-* 03 审计师分所与城市
+* 03 审计师分所与城市 (无手工表: 人->机构来自 AR_CPAINFO 原始快照)
 * 输入: 原始数据/AR_CPAINFO.dta (CPA 注册快照, 人->机构, 取每人最新一条)
 *       原始数据/AR_AFBRANCHINFO.dta (分所登记表, 分所->城市, 取最新快照)
 *       中间数据/PersonID00-24.dta (签署名录)
@@ -16,7 +16,9 @@
 clear all
 set more off
 
-global root "请替换为本地地址"
+* 自动定位项目根目录 (本 do 文件所在目录的上一级)
+global root = subinstr(subinstr("`c(filename)'", "\", "/", .), "/02_code/03_*.do", "", .)
+if "$root" == "" global root "."
 global mid  "$root\01_中间数据"
 
 * ---- 1. 签署名录 (PersonID) ----

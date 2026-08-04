@@ -8,6 +8,12 @@
   - 高德编码失败/降到市级的行维持城市中心兜底并备注
 
 输出: 分所_网络检索_已编码_2026-08-03.csv + 更新 汇总表/已编码补全清单/合成表
+
+用法:
+  set AMAP_KEY=your_key (Windows) 或 export AMAP_KEY=your_key (Linux/Mac)
+  python 06_网络地址高德编码.py
+
+注意: 高德 API Key 需通过环境变量 AMAP_KEY 传入, 不再硬编码于代码中。
 """
 import csv
 import json
@@ -17,8 +23,8 @@ import urllib.parse
 import urllib.request
 
 
-DATE = '2026-08-03'
-KEY = '替换KEY'
+DATE = os.environ.get('AMAP_DATE', '2026-08-03')
+KEY = os.environ.get('AMAP_KEY', '')
 
 
 def find_geo_dir():

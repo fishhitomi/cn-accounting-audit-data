@@ -1,6 +1,6 @@
 -------------------------------------------------------------------------------
       name:  <unnamed>
-       log:  D:\BaiduSyncdisk\A4下\审计地理距离、异地审计（2000-2024）\03_输出\
+       log:  ./03_输出/
 > QC_检查_2000-2024.log
   log type:  text
  opened on:   3 Aug 2026, 18:11:40
@@ -511,7 +511,7 @@ Group variable: year (【时间】- 会计年度)
 . 
 . log close
       name:  <unnamed>
-       log:  D:\BaiduSyncdisk\A4下\审计地理距离、异地审计（2000-2024）\03_输出\
+       log:  ./03_输出/
 > QC_检查_2000-2024.log
   log type:  text
  closed on:   3 Aug 2026, 18:11:41
