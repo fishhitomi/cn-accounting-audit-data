@@ -7,7 +7,7 @@
 clear all
 set more off
 
-global root "D:\BaiduSyncdisk\A4下\审计地理距离、异地审计（2000-2024）"
+global root "请替换为本地地址"
 global raw  "$root\00_原始数据"
 global mid  "$root\01_中间数据"
 global out  "$root\03_输出"
@@ -20,24 +20,24 @@ cap mkdir "$out"
 cd "$raw"
 cap confirm file "STK_LISTEDCOINFOANL.dta"
 if _rc!=0 {
-    unzipfile "$raw\上市公司基本信息年度表104049436(仅供首都经济贸易大学使用).zip"
+    unzipfile "$raw\上市公司基本信息年度表.zip"
 }
 cap confirm file "AR_LISTCOMPAUDIT.dta"
 if _rc!=0 {
-    unzipfile "$raw\上市公司审计机构列表135655476(仅供安徽师范大学使用).zip"
+    unzipfile "$raw\上市公司审计机构列表.zip"
 }
 cap confirm file "AR_CPAINFO.dta"
 if _rc!=0 {
-    unzipfile "$raw\中国注册会计师个人情况表132526654(仅供中央财经大学使用).zip"
+    unzipfile "$raw\中国注册会计师个人情况表.zip"
 }
 * 分总所信息表 (2017-2025): 分所登记城市 / 总所办公地址
 cap confirm file "AR_AFBRANCHINFO.dta"
 if _rc!=0 {
-    unzipfile "$raw\会计事务分所信息(2017-2025)133301945(仅供首都经济贸易大学使用).zip"
+    unzipfile "$raw\会计事务分所信息(2017-2025).zip"
 }
 cap confirm file "AR_AFINFO.dta"
 if _rc!=0 {
-    unzipfile "$raw\会计事务总所信息(2017-2025)133252635(仅供首都经济贸易大学使用).zip"
+    unzipfile "$raw\会计事务总所信息(2017-2025).zip"
 }
 
 * 校验
