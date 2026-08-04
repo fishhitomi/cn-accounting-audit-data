@@ -18,7 +18,7 @@ import urllib.request
 
 
 DATE = '2026-08-03'
-KEY = 'bc8824821d86cafb527f8366762a7661'
+KEY = '替换KEY'
 
 
 def find_geo_dir():
