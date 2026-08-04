@@ -9,7 +9,7 @@
 clear all
 set more off
 
-global root "D:\BaiduSyncdisk\A4下\审计地理距离、异地审计（2000-2024）"
+global root "请替换为本地地址"
 global mid  "$root\01_中间数据"
 
 use "$mid\异地审计_地级市_2000-2024.dta", clear
